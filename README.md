@@ -11,7 +11,7 @@
 
 </div>
 
-> **No longer maintained.** The last release, 1.2.3, is from March 2021. A [user report](https://github.com/consolelabs/VimMotionApp/issues/37) says it freezes or does not work on macOS 26.
+> The last public release, 1.2.3, is from March 2021. A [user report](https://github.com/consolelabs/VimMotionApp/issues/37) says it freezes or does not work on macOS 26.
 
 <p align="center"><img src="img/tutorial.gif" alt="VimMotion showing letter tags on screen and triggering one"></p>
 
