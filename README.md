@@ -1,90 +1,48 @@
-<p align="center">
-	<img width="100" src="img/Icon.png">
-</p>
-<p align="center">
-	<a href="https://webuild.community">
-        	<img src="https://raw.githubusercontent.com/webuild-community/badge/master/svg/made.svg" />
-	</a>
-	<a href="https://github.com/consolelabs/VimMotionApp/releases/latest">
- 		<img src="https://img.shields.io/badge/download-latest-brightgreen.svg" alt="download">
-	<a href="https://img.shields.io/badge/platform-macOS-lightgrey.svg">
- 		<img src="https://img.shields.io/badge/platform-macOS-lightgrey.svg" alt="platform">
-	</a>
-</p>
+<div align="center">
 
-## VimMotion
+<img src="img/Icon.png" width="100" alt="VimMotion icon">
 
-We are bringing vim-easymotion to macOS , where most UI elements can be accessed with your fingers stay on the keyboard. Hope vim users enjoy it as much as we do ♥️
+# VimMotion
 
-Along with the favorite Vimari ext on Safari or Vimium on Chrome, vim users will gain a new power.
+**Click macOS buttons and switch windows from the keyboard, in the style of vim-easymotion.**
 
-<p align="center">
-	<img src="img/screenshot.png">
-	<img src="img/screenshot2.png">
-</p>
+![platform](https://img.shields.io/badge/platform-macOS-lightgrey)
+[![release](https://img.shields.io/badge/release-1.2.3_(2021)-lightgrey)](https://github.com/consolelabs/VimMotionApp/releases/latest)
 
+</div>
 
-## 🚀 Install
+> **No longer maintained.** The last release, 1.2.3, is from March 2021. A [user report](https://github.com/consolelabs/VimMotionApp/issues/37) says it freezes or does not work on macOS 26.
 
-#### Using Homebrew
+<p align="center"><img src="img/tutorial.gif" alt="VimMotion showing letter tags on screen and triggering one"></p>
 
-```Shell
-$ brew tap dwarvesf/homebrew-tap
-$ brew cask install vimmotion
-```
+## Download
 
-#### Manual download
+Get the `.dmg` from the [1.2.3 release](https://github.com/consolelabs/VimMotionApp/releases/latest), open it and drag the app to Applications. It needs macOS 10.13 or later, and 1.2.3 added Apple silicon support. The app asks you to grant it permission.
 
-- [Download latest version](https://github.com/consolelabs/VimMotionApp/releases/latest)
-- Open and drag the app to the Applications folder.
+The old Homebrew instructions no longer apply: the cask was left at 1.2.2.
 
-## 🕹 Usage
-# Hint mode.
+## Use
 
-* `⌘ + ;` To show tags on UI.
-* Type Tag title to filter and trigger action, `Delete` if you want to refilter tags.
-* `esc`, `⌘ + w` or  `⌘ + ;` To dismiss tags.
-* `Spacebar` to temporary hide tags for 0.75s. This helping you see contents under tags without dismiss and reopen Hint mode. 
-* `Tab` to show Switch window mode, `Tab` again to hide it.(This feature required Screen Recording permission to capture windows image for using as thumbnails)
-<p align="center">
-	<img src="img/tutorial.gif">
-</p>
+| Keys | What happens |
+|---|---|
+| `⌘ ;` | Hint mode: letter tags appear on clickable elements. Type a tag to click it, `Delete` to filter again |
+| `Space` | Hide the tags for a moment |
+| `Tab` in hint mode | Switch windows of the current workspace (needs Screen Recording permission) |
+| `⌘ '` | Scroll mode: `Tab` picks a scroll area, `H J K L` scroll |
+| `Esc` or `⌘ W` | Leave the mode |
 
-Assign any Hotkey and Tags label, Revert J <-> K to scroll up - down if you want. 
-<p align="center">
-	<img src="img/preferences.png">
-</p>
+Preferences let you change the hotkey and tag letters and reverse `J` and `K`. Several monitors are supported.
 
-Easy to switch windows of Active workspace with `Tab` in Hint mode.
-<p align="center">
-	<img src="img/switch.png">
-</p>
+<p align="center"><img src="img/preferences.png" alt="VimMotion preferences window"></p>
 
-Multiple monitor supported.
-<p align="center">
-	<img src="img/multiple.JPG">
-</p>
+## Known limits
 
+- Some apps built with Electron do not show tags ([issue 4](https://github.com/consolelabs/VimMotionApp/issues/4)).
+- Mission Control is not supported ([issue 1](https://github.com/consolelabs/VimMotionApp/issues/1)).
+- This repository holds the releases and pictures. It does not hold the source code.
 
+## Other small Mac apps
 
-# Scroll mode
-* `⌘ + '` To show scroll mode on UI.
-* `esc`, `⌘ + w` or  `⌘ + ;` To dismiss scroll mode.
-* `Tab` or `Shift + Tab` to navigate between Scroll area
-* `HJKL` to scroll, you can go to Preferences window to revert J <-> K.
-<p align="center">
-	<img src="img/feature_scroll.png">
-</p>
+[Hidden Bar](https://github.com/consolelabs/hidden) hides menu bar icons. [Blurred](https://apps.apple.com/app/id1497527363) dims inactive windows.
 
-
-## Requirements
-macOS version >= 10.13
-
-## You may also like
-- [Blurred](https://apps.apple.com/app/id1497527363) - A macOS utility that helps reduce distraction by dimming your inactive noise
-- [Hidden](https://github.com/consolelabs/hidden) - An ultra-light MacOS utility that helps hide menu bar icons
-
-## License
-
-Unlicense @ [Dwarves Foundation](https://github.com/dwarvesf)
-
+The repository carries the [Unlicense](LICENSE). Made by Console Labs, [console.so](https://console.so).
